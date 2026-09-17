@@ -82,3 +82,13 @@ app/src/main/java/com/example/checkin
 ## 许可证
 
 仅供个人使用与学习，未指定开源许可证。
+
+## 实机演示
+
+![Image](http://gitee.com/xiao-kesong/check-in/Demonstration image/今日.jpg)
+
+![Image](http://gitee.com/xiao-kesong/check-in/Demonstration image/日历.jpg)
+
+![Image](http://gitee.com/xiao-kesong/check-in/Demonstration image/统计.jpg)
+
+![Image](http://gitee.com/xiao-kesong/check-in/Demonstration image/添加打卡.jpg)
