@@ -81,14 +81,20 @@ app/src/main/java/com/example/checkin
 
 ## 许可证
 
-仅供个人使用与学习，未指定开源许可证。
+本项目以 [PolyForm Noncommercial License 1.0.0](LICENSE) 授权。
+
+- 个人学习、使用和修改可以
+- 可以公开修改后的源码
+- **禁止任何商业用途**
+
+完整条款见仓库根目录 [LICENSE](LICENSE)。
 
 ## 实机演示
 
-![Image](http://gitee.com/xiao-kesong/check-in/DemonstrationImage/今日.jpg)
+![今日](DemonstrationImage/今日.jpg)
 
-![Image](http://gitee.com/xiao-kesong/check-in/DemonstrationImage/日历.jpg)
+![日历](DemonstrationImage/日历.jpg)
 
-![Image](http://gitee.com/xiao-kesong/check-in/DemonstrationImage/统计.jpg)
+![统计](DemonstrationImage/统计.jpg)
 
-![Image](http://gitee.com/xiao-kesong/check-in/DemonstrationImage/添加打卡.jpg)
+![添加打卡](DemonstrationImage/添加打卡.jpg)
