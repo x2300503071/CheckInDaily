@@ -1,0 +1,72 @@
+<resources>
+    <string name="app_name">每日打卡</string>
+    <string name="tab_today">今日</string>
+    <string name="tab_calendar">日历</string>
+    <string name="tab_stats">统计</string>
+    <string name="add_habit">添加任务</string>
+    <string name="edit_habit">编辑任务</string>
+    <string name="empty_today">添加你每天必做的事，避免遗漏</string>
+    <string name="empty_today_not_due">今天没有安排打卡任务</string>
+    <string name="empty_day_tasks">这一天没有任务</string>
+    <string name="empty_stats">还没有统计数据，先去添加任务吧</string>
+    <string name="today_progress">今日进度  %1$d/%2$d</string>
+    <string name="streak_days">已连续 %1$d 天</string>
+    <string name="makeup_tag">补卡</string>
+    <string name="makeup_hint">该日可补卡（仅支持近 30 天）</string>
+    <string name="cannot_modify_day">超出补卡窗口或尚未到这一天</string>
+    <string name="more">更多</string>
+    <string name="action_detail">详情</string>
+    <string name="action_edit">编辑</string>
+    <string name="action_move_up">上移</string>
+    <string name="action_move_down">下移</string>
+    <string name="action_delete">删除</string>
+    <string name="action_cancel">取消</string>
+    <string name="action_ok">确定</string>
+    <string name="action_save">保存</string>
+    <string name="action_back">返回</string>
+    <string name="delete_title">删除任务</string>
+    <string name="delete_message">确定删除「%1$s」？历史打卡会保留，任务不再出现在清单中。</string>
+    <string name="prev_month">上一月</string>
+    <string name="next_month">下一月</string>
+    <string name="stats_title">坚持记录</string>
+    <string name="stat_week">本周</string>
+    <string name="stat_month">本月</string>
+    <string name="stat_streak">连续</string>
+    <string name="stat_streak_unit">完美天</string>
+    <string name="habit_ranking">任务排行</string>
+    <string name="habit_missing">任务不存在或已删除</string>
+    <string name="month_rate_caption">本月 %1$d/%2$d · 完成率 %3$d%%</string>
+    <string name="legend_done">实心为已打卡，浅绿为补卡</string>
+    <string name="legend_makeup">圆点表示该日含补卡</string>
+    <string name="templates">快捷模板</string>
+    <string name="habit_name">任务名称</string>
+    <string name="pick_icon">图标</string>
+    <string name="pick_color">颜色</string>
+    <string name="repeat_weekdays">重复</string>
+    <string name="reminder_switch">本地提醒</string>
+    <string name="reminder_desc">到点若尚未打卡，会发送一条通知</string>
+    <string name="reminder_time">提醒时间  %1$s</string>
+    <string name="pick_time">选择时间</string>
+    <string name="reminder_channel_name">打卡提醒</string>
+    <string name="reminder_channel_desc">每日任务未完成时的本地提醒</string>
+    <string name="reminder_title">还有未完成的打卡</string>
+    <string name="reminder_text">还有未完成：%1$s</string>
+    <string-array name="weekdays_short">
+        <item>一</item>
+        <item>二</item>
+        <item>三</item>
+        <item>四</item>
+        <item>五</item>
+        <item>六</item>
+        <item>日</item>
+    </string-array>
+    <string-array name="weekdays_full">
+        <item>周一</item>
+        <item>周二</item>
+        <item>周三</item>
+        <item>周四</item>
+        <item>周五</item>
+        <item>周六</item>
+        <item>周日</item>
+    </string-array>
+</resources>
