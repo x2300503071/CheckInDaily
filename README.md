@@ -25,7 +25,7 @@
 | 语言 / UI | Kotlin + Jetpack Compose + Material 3 |
 | 存储 | Room（纯本地） |
 | 最低系统 | Android 7.0（API 24） |
-| 包名 | `com.example.checkin` |
+| 包名 | `com.xiaokesong.checkindaily` |
 
 ## 在 Android Studio 中运行
 
@@ -68,7 +68,7 @@ gradlew.bat :app:assembleDebug
 ## 项目结构
 
 ```
-app/src/main/java/com/example/checkin
+app/src/main/java/com/xiaokesong/checkindaily
   data/          Room 实体、Dao、仓库
   domain/        打卡计算、图标与模板
   reminder/      本地闹钟与通知
